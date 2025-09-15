@@ -7,10 +7,10 @@ This project demonstrates core concepts of backend development including routing
 
 ## 📂 Project Structure
 
-├── config/ # Configuration files (database, environment, etc.)
-├── models/ # Data models
-├── node_modules/ # Dependencies (auto-generated)
-├── app.js # Main application entry point
+- config/ # Configuration files (database, environment, etc.)
+- models/ # Data models
+- node_modules/ # Dependencies (auto-generated)
+- app.js # Main application entry point
 
 ---
 
